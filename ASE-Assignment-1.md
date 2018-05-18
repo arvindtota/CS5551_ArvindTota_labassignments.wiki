@@ -1,6 +1,5 @@
-# Welcome to CS5551_ArvindTota_labassignments Wiki:
+# Welcome to ASE Assignment 1 Wiki:
 
-### This is the first ASE LAB Assignment.
 
 1) Firstly, I have created a class diagram for the Hospital Management system using the website Creately.
 You can find the Class diagram for the Hospital Management System from the link:
